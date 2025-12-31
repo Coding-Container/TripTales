@@ -1,0 +1,4 @@
+YourDestination.db
+*.db
+node_modules/
+.env
